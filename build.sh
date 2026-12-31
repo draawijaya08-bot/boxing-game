@@ -1,4 +1,5 @@
 set -e
+node prepare-audio.mjs
 node_modules/.bin/asc raster.ts --runtime stub --initialMemory 372 --optimize -o dist/paint.wasm
 node test.mjs
 node timing.mjs

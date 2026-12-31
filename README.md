@@ -12,7 +12,7 @@ npm run build
 python3 -m http.server 8080 --directory dist
 ```
 
-Buka [localhost](http://localhost:8080). Folder `dist/` sudah berisi versi siap main, jadi untuk mencoba langsung cukup jalankan perintah server. Gunakan Bash untuk proses build. Di Windows, gunakan Git Bash atau WSL.
+Buka [localhost](http://localhost:8080). Untuk mencoba tanpa menginstal dependensi, jalankan `node prepare-audio.mjs` lalu perintah server di atas. Gunakan Bash untuk proses build. Di Windows, gunakan Git Bash atau WSL.
 
 ## Kontrol
 
@@ -28,6 +28,10 @@ Buka [localhost](http://localhost:8080). Folder `dist/` sudah berisi versi siap 
 | Esc | Jeda saat melawan komputer |
 
 Di HP, gunakan orientasi lanskap, joystick dan tombol sentuh. Untuk menonton animasi petinju, buka **Fighters**, pilih petinju, lalu tekan **Tonton intro**.
+
+## Musik
+
+Dua bagian `assets/mix.m4a.part0` dan `assets/mix.m4a.part1` menyimpan musik lengkap. `npm ci` dan `npm run build` otomatis menyatukannya ke `dist/mix.m4a` dan memeriksa SHA-256. Untuk hosting statis jalankan build sebelum menerbitkan isi `dist/`.
 
 ## Pengembangan
 
